@@ -468,6 +468,35 @@ publications:
       url: https://doi.org/10.1177/1938965517744075
 - field: Computer Science Conference Proceedings
   items:
+  - title: 'Expanding Credit Access with Alternative Data: Predicting Delinquency from Mobile Phone Behavior'
+    authors:
+    - Sungeun Park
+    - Dahye Kim
+    - Claire Shi
+    - Dominic Russel
+    - Costas Arkolakis
+    - Spencer Y. Kwon
+    - Hyunjoo Yang
+    journal: Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-27), Special Track on AI for Social Impact
+    year: 2027
+    note: Forthcoming
+    abstract: >-
+      Financial exclusion is a global social problem. In much of the world, limited credit bureau data restricts access to
+      affordable borrowing. Even where credit scoring systems exist, their reliance on past borrowing disadvantages people
+      with thin credit history, who often are among the most vulnerable. Mobile phones, by contrast, are more universal,
+      and may provide valuable information where credit records are unavailable. We test whether mobile data can predict
+      loan delinquency (i.e., missed debt payments) for vulnerable borrowers. A credible test requires comparing mobile
+      and conventional credit data for the same individuals, rarely possible in prior work. We use a unique proprietary
+      dataset: records from Korea's largest credit bureau, covering most of the working-age population, merged with
+      records from the country's largest mobile carrier. We first show that mobile data alone predict delinquency
+      comparably to standard credit data and meaningfully improve prediction when added to credit information. We then
+      show that the most informative proxies capture otherwise difficult-to-observe dimensions of individuals' economic
+      lives. Phone-bill repayment behavior provides early signals of financial distress, while location data capture
+      mobility and regularity in work patterns. Engagement with financial apps, including those related to lending and
+      investment, provides additional information. Finally, we show that incremental predictive gains are largest among
+      lower-socioeconomic-status borrowers, for whom conventional credit records are least informative. These findings
+      suggest that mobile data can both improve existing credit-scoring systems and support broader access to formal
+      credit.
   - title: Fine-Grained Socioeconomic Prediction from Satellite Images with Distributional Adjustment
     authors:
     - Donghyun Ahn
