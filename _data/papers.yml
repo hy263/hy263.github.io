@@ -290,6 +290,15 @@ publications:
       url: ../data/
 - field: 'Economics: Current Korean Issues'
   items:
+  - title: 'Costly Cities, Few Children: The Geography of Low Fertility in Korea'
+    authors:
+    - Costas Arkolakis
+    - Jun Hee Kwak
+    - Jaemin Woo
+    - Hyunjoo Yang
+    journal: AEA Papers and Proceedings
+    year: 2027
+    note: Forthcoming
   - title: To Move or Not to Move? Immigration and Natives’ Neighborhood Choices in Seoul, Korea
     authors:
     - Joseph Han
