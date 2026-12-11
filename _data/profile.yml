@@ -5,7 +5,7 @@ affiliations:
   - College of Economics, Sogang University, South Korea
   - Graduate School of Artificial Intelligence (Affiliated faculty)
 email_display: hyang (at) sogang.ac.kr
-tagline: "A research integrator and a builder of new data for understanding Korea's development."
+tagline: "When does history leave a lasting mark on development, and when does fast growth erase it? New data from Korea."
 bio: >-
   Hyunjoo Yang examines Korea's long-run development and contemporary economic challenges using newly
   constructed historical, administrative, spatial, and digital data. His methodology combines applied
@@ -13,11 +13,20 @@ bio: >-
   political legacies, regional development, and household behavior.
 research:
   - >-
-    His research builds new data from Korean historical records to study how state violence, land redistribution and
-    local institutions shaped long-run development. He links a century of sources, including colonial land ledgers,
-    topographic maps from the 1910s to the 1990s, village surveys, censuses and administrative registers, at the level of
-    the village, the parcel and the 1 km grid, and develops and validates computer-vision methods to read historical maps
-    at scale.
+    His research asks when the past leaves a lasting mark on development and when fast growth erases it. Korea is a
+    sharp test: within two generations it moved from colonial rule, war and poverty to a high-income economy, after
+    land reform and state-led rural programs. He builds new data from Korean historical records, including colonial land
+    ledgers, topographic maps from the 1910s to the 1990s, village surveys, censuses and administrative registers,
+    linked at the level of the village, the parcel and the 1 km grid, and develops computer-vision methods to read
+    historical maps at scale.
+  - >-
+    His findings show both sides. Early Protestant missions raised literacy, but the gap disappeared once public
+    schooling spread. Clan structure shaped how villages cooperated in the New Village Movement, and the movement left a
+    lasting political legacy. Large landholdings were already scattered before the 1950 land reform, so there were few
+    large blocks for the reform to break up.
+  - >-
+    A second line of work uses large administrative and mobile-phone data to study Korea's current challenges: low
+    fertility, household debt and access to credit.
   - >-
     A central goal of his work is to make these data available to other researchers. Current and forthcoming releases
     include a 1 km grid of households and population for Korea from 1918 to 1990, a georeferenced layer of about 35,000
