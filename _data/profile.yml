@@ -7,10 +7,8 @@ affiliations:
 email_display: hyang (at) sogang.ac.kr
 tagline: "When does history leave a lasting mark on development, and when does fast growth erase it? New data from Korea."
 bio: >-
-  Hyunjoo Yang examines Korea's long-run development and contemporary economic challenges using newly
-  constructed historical, administrative, spatial, and digital data. His methodology combines applied
-  microeconomics with GIS, machine learning, and interdisciplinary collaboration to study institutions,
-  political legacies, regional development, and household behavior.
+  Hyunjoo Yang is an economist who studies Korea's long-run development and its current economic challenges.
+  His methodology combines applied microeconomics with GIS, machine learning, and interdisciplinary collaboration.
 research:
   - >-
     His research asks when the past leaves a lasting mark on development and when fast growth erases it. Korea is a
@@ -32,7 +30,7 @@ research:
     include a 1 km grid of households and population for Korea from 1918 to 1990, a georeferenced layer of about 35,000
     villages from the 1972 New Village survey with 1930 clan composition, and parcel-level records linking colonial land
     ledgers to the modern cadaster.
-interests: Korean economic history, political economy, spatial economics, applied microeconomics, machine learning, and data construction
+interests: Long-run development and persistence, Korean economic history, political economy, spatial economics, household finance and fertility, machine learning, and data construction
 education:
   - PhD in Economics, Brown University (2016)
   - MSc in Economics, London School of Economics (2010)
