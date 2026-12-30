@@ -495,18 +495,21 @@ publications:
       url: https://doi.org/10.1177/1938965517744075
 - field: Computer Science Conference Proceedings
   items:
-  - title: 'Expanding Credit Access with Alternative Data: Predicting Delinquency from Mobile Phone Behavior'
+  - title: Mobile-Carrier Data Improve Loan Delinquency Prediction
     authors:
     - Sungeun Park
     - Dahye Kim
-    - Claire Shi
     - Dominic Russel
+    - Claire Shi
     - Costas Arkolakis
     - Spencer Y. Kwon
     - Hyunjoo Yang
-    journal: Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-27), Special Track on AI for Social Impact
+    journal: Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI-27), Special Track on AI for Social Impact
     year: 2027
     note: Forthcoming
+    links:
+    - label: Supplement
+      url: https://github.com/JuliaPark19/mobile-carrier-delinquency
     abstract: >-
       Financial exclusion is a global social problem. In much of the world, limited credit bureau data restricts access to
       affordable borrowing. Even where credit scoring systems exist, their reliance on past borrowing disadvantages people
