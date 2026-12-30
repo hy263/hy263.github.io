@@ -79,6 +79,24 @@ working_papers:
     with higher baseline infection do not produce relatively more notable people, as listed in Korean Wikipedia,
     in the cohorts that were in school during 1971–77. A second test with credit-bureau data on a 1 km grid also
     finds no credible effect.'
+- title: Predicting Non-Covered Hospital Prices in Korea
+  authors:
+  - Yunji Choi
+  - Hyunjoo Yang
+  year: 2026
+  abstract: 'Background: Korea is known for its single-payer universal health coverage. However, the prices of services it does not cover remain unregulated and are set by hospitals. As a result, the price of the same service varies widely across hospitals. Existing studies of price determinants typically relate price to one or a few institution characteristics using linear models.
+
+
+    Objective: To examine which institution characteristics predict the non-covered price of manual therapy, a service often regarded as overused, whether their associations with price match hospital pricing theory, and whether linear models are sufficient.
+
+
+    Methods: We linked listed prices and institution characteristics for 2,335 hospitals, and additionally linked financial statements for large hospitals. We predicted each institution''s mean listed price with gradient-boosted trees (XGBoost) using 45 theory-based characteristics, alone and with 575 others, and compared them with OLS and Lasso. We described associations using out-of-fold SHAP values and cross-fitted partial correlations.
+
+
+    Results: The median listed price was 95,000 KRW, with wide variation. XGBoost on the 45 theory-based characteristics reached a test R² of 0.52, close to 0.54 with all 620, compared with 0.42 for OLS and Lasso on the same 45. Bed count and institution age had nonlinear relationships with price, with younger institutions charging a premium. Public ownership was associated with lower prices and MRI scanners with higher prices, as theory predicts.
+
+
+    Conclusions: Characteristics that theory identifies as price determinants predict non-covered prices well. Their relationships with price, however, are often nonlinear, implying linear analyses of one characteristic such as OLS can misstate them.'
 - title: 'The Geography of Fertility: Theory and Evidence from Korea'
   authors:
   - Costas Arkolakis
